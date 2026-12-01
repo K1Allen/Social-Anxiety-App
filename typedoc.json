@@ -1,0 +1,21 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "plugin": ["typedoc-plugin-markdown"],
+  "entryPoints": ["app", "components", "lib", "middleware.ts"],
+  "entryPointStrategy": "expand",
+  "tsconfig": "tsconfig.json",
+  "out": "docs",
+  "name": "Social Anxiety App",
+  "readme": "none",
+  "includeVersion": true,
+  "exclude": ["**/node_modules/**", "**/.next/**", "**/*.test.ts", "**/*.test.tsx"],
+  "excludeExternals": true,
+  "excludePrivate": true,
+  "intentionallyNotExported": ["DeleteRelationshipButtonProps", "RelationshipFormProps"],
+  "skipErrorChecking": true,
+  "hideGenerator": false,
+  "sort": ["source-order"],
+  "entryFileName": "README.md",
+  "hidePageHeader": true,
+  "useCodeBlocks": true
+}
